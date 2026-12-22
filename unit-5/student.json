@@ -1,0 +1,14 @@
+{
+  "name": "Muskan Kumari",
+  "tagline": "1st Year B.Tech CSE Student | Web Developer",
+  "about": "I am a first-year engineering student passionate about web development, C programming, and building clean user interfaces.",
+  "skills": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "C Programming",
+    "Git & GitHub"
+  ],
+  "email": "muskan.abc@example.com",
+  "github": "https://github.com"
+}

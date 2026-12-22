@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            background-color: #f8fafc;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #0f172a, #1e3a8a);
+            color: #ffffff;
+            text-align: center;
+            padding: 45px 20px;
+        }
+        nav a {
+            color: #ffffff;
+            margin: 0 12px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            max-width: 750px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        section {
+            background: #ffffff;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+        }
+        h2 {
+            margin-top: 0;
+            color: #1e3a8a;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 8px;
+        }
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+            padding: 0;
+        }
+        .skills-list li {
+            background-color: #eff6ff;
+            color: #1d4ed8;
+            border: 1px solid #bfdbfe;
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-weight: 600;
+        }
+        footer {
+            text-align: center;
+            padding: 18px;
+            background-color: #0f172a;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 id="student-name">Muskan Kumari</h1>
+        <p id="student-tagline">1st Year B.Tech CSE Student | Web Developer</p>
+        <nav>
+            <a href="#about">About Me</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p id="student-about">
+                I am a first-year engineering student passionate about web development,
+                C programming, and building clean user interfaces.. I enjoy turning 
+                ideas into responsive, user-friendly websites using HTML5, CSS3, and 
+                JavaScript, and I am continuously exploring modern software tools to 
+                build practical real-world projects.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul id="skills-list" class="skills-list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Git & GitHub</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p><strong>Email:</strong> <span id="student-email">muskan.abc@example.com</span></p>
+            <p><strong>GitHub:</strong> <a id="student-github" href="https://github.com" target="_blank">github.com</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Personal Portfolio | Deployed via GitHub Pages</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
