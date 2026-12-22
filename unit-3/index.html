@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Card</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f1f5f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+        /* CSS Box Model: width, padding, margin, border */
+        .card {
+            background-color: #ffffff;
+            width: 310px;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid #cbd5e1;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        /* Hover effect */
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 14px 28px rgba(37, 99, 235, 0.2);
+        }
+        .card-header {
+            background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+            height: 85px;
+        }
+        .student-img {            
+            height: 130px;            
+            object-fit: cover;         /* Crops edges cleanly without stretching the face */
+            object-position: center top; /* Keeps the head/face centered at the top */
+            border-radius: 6px;        /* Slight rounded corners (use 50% for a circle) */
+            border: 2px solid #2b6cb0; /* Clean frame border */
+            display: block;            /* Removes extra bottom spacing */
+            margin: 0 auto;
+        }
+        .card-body {
+            padding: 15px 25px 25px;
+        }
+        .student-name {
+            margin: 8px 0 4px;
+            font-size: 1.35rem;
+            color: #0f172a;
+        }
+        .badge {
+            display: inline-block;
+            background-color: #dbeafe;
+            color: #1e40af;
+            font-size: 0.8rem;
+            font-weight: bold;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 15px;
+        }
+        .details {
+            text-align: left;
+            background-color: #f8fafc;
+            padding: 12px 15px;
+            border-radius: 8px;
+            font-size: 0.92rem;
+            color: #334155;
+            line-height: 1.7;
+        }
+        /* Media query for mobile screens */
+        @media (max-width: 450px) {
+            .card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="card-header"></div>
+        <h1>Rungta University</h1>
+        <!-- Replace src with your own photo file name like "myphoto.jpg" -->
+        <img src="photo.jpeg" alt="Student Photograph" class="student-photo">
+        <div class="card-body">
+            <h2 class="student-name">Muskan Kumari</h2>
+            <span class="badge">B.Tech 1st Year</span>
+            <div class="details">
+                <strong>Course:</strong> Computer Science (CSE)<br>
+                <strong>Semester:</strong> 1st Semester<br>
+                <strong>Roll No:</strong> 202600018
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
